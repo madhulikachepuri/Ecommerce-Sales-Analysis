@@ -22,4 +22,4 @@ An end-to-end data analysis project exploring 34,500 e-commerce transactions to 
 - **Power BI:** Interactive dashboard
 
 ## Dashboard
-Dashboard preview will be added here.
+![E-Commerce Sales Dashboard](dashboard.png)
